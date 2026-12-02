@@ -28,7 +28,7 @@ Current Learning: Python and Cloud Computing
 
 ### Projects
 
-- **[Libriverse](https://github.com/victoraugustotlb/Libriverse)** — virtual library platform with a custom API for tracking reading progress and discovering books, letting users build and organize their own library
+- **[Olist-GBM-SQL-Model](https://github.com/victoraugustotlb/Olist-GBM-SQL-Model)** — predicts bad customer reviews right after delivery on the Olist e-commerce dataset, so a company can act before the rating arrives; 31 features engineered in PostgreSQL, LightGBM classifier, ROC-AUC 0.717 vs 0.679 baseline
 - **[Reserva-Hotel-LIC](https://github.com/victoraugustotlb/Reserva-Hotel-LIC)** — hotel management system in C++ with check-in/check-out flow, occupancy visualization, and guest tracking
 - **[ScanBox](https://github.com/victoraugustotlb/ScanBox.git)** — mobile app (Swift) for delivery tracking, letting couriers scan packages and log photo, GPS coordinates, and timestamp on completion; built offline-first so it works without signal and syncs automatically once reconnected. 2nd place at InovaAI Hackathon
 
